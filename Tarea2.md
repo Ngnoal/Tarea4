@@ -63,6 +63,14 @@ En esta guía aprenderemos a como crear un contenedor de archivos cifrado común
 
 ![imagen](Cap5.png)
 
+## ¿Qué otros tipos de cifrado existen?
+
+- **AES** (*Advanced Encryption Standard*): Es el más popular, rápido y utilizado a nivel mundial (estándar gubernamental y comercial). En procesadores modernos cuenta con aceleración por hardware (AES-NI), lo que hace que vaya extremely rápido. Utiliza claves de 256 bits.   
+- **Serpent**: Conocido por ser extremadamente robusto y conservador en su diseño (fue uno de los finalistas del concurso AES). Tiene un margen de seguridad teórica muy alto, aunque es un poco más lento que AES.   
+- **Twofish**: Otro de los grandes finalistas del concurso AES. Diseñado por Bruce Schneier, es rápido, muy seguro y destaca por usar claves dependientes en su estructura interna.
+- **Camellia**: Un algoritmo desarrollado en Japón (por Mitsubishi y NTT) de nivel internacional, aprobado por estándares ISO/IEC, con un rendimiento y seguridad comparables a AES.
+- **Kuznyechik** (GOST R 34.12-2015): Es el algoritmo de cifrado estándar oficial de la Federación Rusa. Se añadió para cumplir con normativas de alta seguridad específicas de esa región. 
+
 - ### Escoger espacio del contenedor:
 
     Ahora nos preguntarán cuanto espacio deseamos asignar de nuestro disco dedicado al contenedor.
