@@ -89,6 +89,9 @@ En esta guía aprenderemos a como crear un contenedor de archivos cifrado común
 
 ![imagen](Cap9.png)
 
+### *¿Sabías qué?*
+>Una de las curiosidades más alucinantes sobre el cifrado moderno  es el tiempo que llevaría descifrarlo mediante un ataque de fuerza bruta (es decir, probando combinaciones de contraseñas al azar). Se calcula que, incluso utilizando el superordenador más potente del mundo actual, tardaría billones de años en probar todas las claves posibles... ¡mucho más tiempo del que le queda de vida al universo entero! Por esta razón, los sistemas de cifrado actuales se consideran matemáticamente indescifrables por la fuerza bruta, y la única forma real que tienen los atacantes de robar tus datos es si descubren tu contraseña o si la obtienen cuando el contenedor ya está abierto y descifrado en tu ordenador.
+
 - ### Una vez finalizado podéis ir al menú de Veracrypt y darle clic a *"montar"* para poder **desencriptar temporalmente** el contenedor y poder introducir archivos dentro. Os pedirá que elijáis una ubicación de las muchas disponibles. 
 
 
