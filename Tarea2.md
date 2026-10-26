@@ -75,7 +75,7 @@ En esta guía aprenderemos a como crear un contenedor de archivos cifrado común
 
     Ahora nos preguntarán cuanto espacio deseamos asignar de nuestro disco dedicado al contenedor.
 
-    > Atención: Tened en cuenta que sistema nos mostrará el espacio del disco disponible **MENOS** lo del contenedor. Aunque el contenedor esté vacío, **nuestro PC lo detectará como espacio reservado.**
+    > Atención: Tened en cuenta que sistema nos mostrará el espacio del disco disponible **RESTANDO** el tamaño de nuestro contenedor. Aunque el contenedor esté vacío, **nuestro PC lo detectará como espacio reservado.**
 
 ![imagen](Cap7.png)
 
