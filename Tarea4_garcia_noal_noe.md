@@ -105,7 +105,8 @@ Nota: El siguiente comando os permite conocer el tipo de encriptado que usan vue
 ```
 manage-bde -status 
 ````
-
+## Información del proyecto
+Esta documentación se ha elaborado utilizando Markdown.
 ---
 ## Recomendaciones de seguridad 🔐
 
