@@ -107,6 +107,11 @@ manage-bde -status
 ````
 ## Información del proyecto
 Esta documentación se ha elaborado utilizando Markdown.
+## Próximas mejoras
+
+- Añadir más ejemplos prácticos a la documentación.
+- Incorporar capturas de pantalla explicativas.
+- Ampliar la información de los diferentes apartados.
 ---
 ## Recomendaciones de seguridad 🔐
 
